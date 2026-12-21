@@ -1,0 +1,5 @@
+{
+  "name": "agent-testing-ladder",
+  "version": "1.0.0",
+  "description": "6-level testing workflow, evidence gates, anti-rationalization rebuttals, and test-immutability hooks for coding agents."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "swarm",
+  "version": "1.0.0",
+  "description": "Token-efficient multi-agent swarm workflow with context rules, subagent orchestration, debugging protocols, skills, and deterministic hook guardrails.",
+  "author": {
+    "name": "Dhanushkumar R"
+  }
+}
