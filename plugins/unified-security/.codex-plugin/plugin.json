@@ -1,0 +1,14 @@
+{
+  "name": "unified-security",
+  "version": "1.0.0",
+  "description": "Unified multi-domain defensive security skill and plugin package for code, cloud, IaC, edge, supply chain, AI, and agent-skill reviews.",
+  "license": "Apache-2.0",
+  "skills": ["./"],
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./mcp.json",
+  "capabilities": {
+    "modes": ["guidance", "threat-model", "full-audit", "diff-review", "skill-audit", "triage-and-patch"],
+    "readOnlyByDefault": true,
+    "requiresUserApprovalForPatches": true
+  }
+}

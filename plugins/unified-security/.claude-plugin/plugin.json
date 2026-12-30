@@ -1,0 +1,11 @@
+{
+  "name": "unified-security",
+  "version": "1.0.0",
+  "description": "Unified multi-domain defensive security package combining code audit, diff review, threat modeling, cloud/IaC, edge/Zero Trust, supply-chain/AI, skill safety audits, adversarial verification, and patch suggestions.",
+  "license": "Apache-2.0",
+  "skills": "./",
+  "commands": "./commands",
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./mcp.json"
+}

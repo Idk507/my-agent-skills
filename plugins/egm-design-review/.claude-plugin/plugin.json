@@ -1,0 +1,10 @@
+{
+  "name": "egm-design-review",
+  "version": "2.0.0",
+  "description": "Google Elephant-Goldfish Model (EGM) workflow plugin: long-horizon No-Code Elephant planning + isolated zero-context Goldfish adversarial review.",
+  "license": "Apache-2.0",
+  "sources": [
+    "https://github.com/google/elephant-goldfish-model",
+    "https://opensource.googleblog.com/2026/10/introducing-elephant-goldfish-model-plugin.html"
+  ]
+}

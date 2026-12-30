@@ -1,0 +1,12 @@
+{
+  "name": "ralph-loop",
+  "version": "2.0.0",
+  "description": "Production-hardened RALPH (Ralph Wiggum Loop) plugin with fresh-context iteration loop, dual-condition exit gate, 3-state circuit breaker, and stop_hook_active safety.",
+  "license": "MIT",
+  "sources": [
+    "https://github.com/snarktank/ralph",
+    "https://github.com/frankbria/ralph-claude-code",
+    "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/ralph-loop/README.md",
+    "https://github.com/shanraisshan/claude-code-best-practice"
+  ]
+}

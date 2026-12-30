@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs');const cp=require('child_process');const path=require('path');const data=JSON.parse(fs.readFileSync(0,'utf8'));const fp=(data.tool_input&&data.tool_input.file_path)||'';if(path.basename(fp)==='findings.json'){const root=process.env.CLAUDE_PLUGIN_ROOT||'.';const res=cp.spawnSync('node',[path.join(root,'scripts','validate-findings.js'),fp],{stdio:'inherit'});process.exit(res.status||0);}\""
+          }
+        ]
+      }
+    ]
+  },
+  "_notes": "Claude Code compatible hook schema. Policy note: during read-only audits avoid git write/push, remote pipe-to-shell, recursive deletes, and world-writable chmod; during threat-model mode restrict writes to SECURITY.md and .security/THREAT-MODEL.md. Hooks act as accidental slip-guards only, not OS security boundaries."
+}

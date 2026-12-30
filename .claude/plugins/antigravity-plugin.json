@@ -1,0 +1,10 @@
+{
+  "_comment": "Google Antigravity compatible plugin manifest (.antigravity-plugin/plugin.json)",
+  "_source": "https://antigravity.google/docs/skills/",
+  "name": "ai-agent-ecosystem-pack",
+  "version": "1.0.0",
+  "description": "Progressive-disclosure Agent Skills (<=500 lines per SKILL.md, <=45 KiB read budget) for Antigravity.",
+  "skills": "./skills",
+  "rules": "./.claude/rules",
+  "agents": "./agents"
+}

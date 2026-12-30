@@ -1,0 +1,15 @@
+{
+  "name": "microsoft-security-and-sre",
+  "version": "2.0.0",
+  "description": "Microsoft Security/Azure/APM packaging, Probity TDD enforcement, and Google SRE FIRE incident-response plugin.",
+  "license": "MIT",
+  "sources": [
+    "https://github.com/microsoft/skills",
+    "https://github.com/microsoft/azure-skills",
+    "https://github.com/microsoft/apm",
+    "https://github.com/Azure/Security-Copilot",
+    "https://github.com/vinayaklatthe/microsoft-security-skills",
+    "https://github.com/nizos/probity",
+    "https://github.com/paulip114/sre-practice-skills"
+  ]
+}

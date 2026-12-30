@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "cloudflare": {
+      "type": "http",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "description": "Optional Cloudflare Code Mode MCP server for API and developer docs (Zero Trust, Gateway, WAF, Workers). Uses OAuth or Bearer token.",
+      "enabled": false
+    },
+    "cloudflare-casb": {
+      "type": "http",
+      "url": "https://casb.mcp.cloudflare.com/mcp",
+      "description": "Optional Cloudflare One CASB posture inspection MCP server.",
+      "enabled": false
+    },
+    "google-secops": {
+      "command": "uvx",
+      "args": ["google-secops-mcp"],
+      "description": "Optional Google SecOps (Chronicle SIEM/SOAR) MCP server. Requires ADC credentials.",
+      "enabled": false
+    },
+    "google-scc": {
+      "command": "uvx",
+      "args": ["scc-mcp"],
+      "description": "Optional Google Security Command Center (SCC) MCP server. Requires ADC credentials.",
+      "enabled": false
+    },
+    "google-gti": {
+      "command": "uvx",
+      "args": ["gti-mcp"],
+      "description": "Optional Google Threat Intelligence (GTI) MCP server. Requires configured credentials.",
+      "enabled": false
+    }
+  }
+}

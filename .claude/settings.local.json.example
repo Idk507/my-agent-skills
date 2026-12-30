@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to .claude/settings.local.json (git-ignored) for personal overrides. Never commit credentials.",
+  "model": "sonnet",
+  "permissions": {
+    "allow": [
+      "Bash(pytest*)",
+      "Bash(npm test*)",
+      "Bash(npx playwright test*)"
+    ]
+  }
+}

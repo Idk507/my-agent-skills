@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to hooks-config.local.json (git-ignored) for local developer overrides.",
+  "notifications": {
+    "sound_enabled": true
+  },
+  "security_guard": {
+    "strict_mode": true
+  }
+}

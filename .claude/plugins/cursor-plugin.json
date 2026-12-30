@@ -1,0 +1,9 @@
+{
+  "_comment": "Cursor compatible plugin manifest (.cursor-plugin/plugin.json)",
+  "_source": "https://github.com/cloudflare/skills",
+  "name": "ai-agent-ecosystem-pack",
+  "version": "1.0.0",
+  "description": "Portable SKILL.md pack and rule set for Cursor.",
+  "skills": "./skills",
+  "rules": "./.claude/rules"
+}

@@ -1,0 +1,21 @@
+{
+  "_comment": "Hook runtime configuration adapted from https://github.com/shanraisshan/claude-code-best-practice",
+  "logging": {
+    "enabled": true,
+    "log_file": ".claude/hooks/logs/hooks-log.jsonl",
+    "max_entries_hint": 5000
+  },
+  "security_guard": {
+    "block_on_match": true,
+    "strict_mode": true,
+    "warn_only_patterns": []
+  },
+  "stop_gate": {
+    "require_verification_note": false,
+    "warn_on_untracked_secrets": true
+  },
+  "notifications": {
+    "sound_enabled": false,
+    "comment": "Override in hooks-config.local.json (git-ignored) if desired"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "OpenAI Codex CLI v0.122+ compatible plugin manifest (.codex-plugin/plugin.json)",
+  "_source": "https://github.com/openai/plugins",
+  "name": "ai-agent-ecosystem-pack",
+  "version": "1.0.0",
+  "description": "Cross-domain agent skills, subagents, commands, and hooks aligned with OpenAI Plugins spec.",
+  "skillsDir": "./skills",
+  "agentsDir": "./agents",
+  "commandsDir": "./.claude/commands",
+  "hooksConfig": "./.claude/settings.json"
+}

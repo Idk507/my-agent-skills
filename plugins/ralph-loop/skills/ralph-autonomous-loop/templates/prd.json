@@ -1,0 +1,15 @@
+{
+  "branchName": "feat/example-feature",
+  "maxIterations": 10,
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Small single-context-window vertical slice",
+      "acceptanceCriteria": [
+        "Unit tests pass",
+        "Typecheck/lint passes"
+      ],
+      "passes": false
+    }
+  ]
+}

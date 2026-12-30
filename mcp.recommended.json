@@ -1,0 +1,83 @@
+{
+  "_comment": "Optional recommended MCP servers. Copy only the entries you need into .mcp.json to keep idle tool schemas under the 40% working context budget. Never store plaintext secrets here — use env vars or OAuth.",
+  "mcpServers": {
+    "serena": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/oraios/serena", "serena", "start-mcp-server", "--context", "ide-assistant", "--project", "${CLAUDE_PROJECT_DIR}"],
+      "_category": "coding-docs",
+      "_auth": "None (local LSP symbol navigation)"
+    },
+    "repomix": {
+      "command": "npx",
+      "args": ["-y", "repomix", "--mcp"],
+      "_category": "coding-docs",
+      "_auth": "None (local repo packing; pairs with token-economizer-ops)"
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "_category": "github-ci",
+      "_auth": "OAuth or GitHub PAT"
+    },
+    "neon": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp",
+      "_category": "databases",
+      "_auth": "OAuth (pairs with postgres-and-neon-optimization)"
+    },
+    "dbhub": {
+      "command": "npx",
+      "args": ["-y", "@bytebase/dbhub@latest", "--dsn", "${DATABASE_URL}"],
+      "_category": "databases",
+      "_auth": "Env DATABASE_URL (multi-DB read/EXPLAIN)"
+    },
+    "duckdb": {
+      "command": "uvx",
+      "args": ["mcp-server-motherduck", "--db-path", "${DUCKDB_PATH}"],
+      "_category": "databases",
+      "_auth": "None for local .duckdb/Parquet (optional MOTHERDUCK_TOKEN)"
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--isolated", "--headless", "--slim"],
+      "_category": "browser-testing",
+      "_auth": "None (live LCP/INP/CLS traces & Lighthouse for /webperf)"
+    },
+    "sentry": {
+      "type": "http",
+      "url": "https://mcp.sentry.dev/mcp",
+      "_category": "cloud-observability",
+      "_auth": "OAuth (pairs with sentry-error-debugging & sre-incident-fire)"
+    },
+    "azure": {
+      "command": "npx",
+      "args": ["-y", "@azure/mcp@latest", "server", "start"],
+      "_category": "cloud-observability",
+      "_auth": "Azure CLI / Entra ID login (pairs with microsoft-security-and-sre)"
+    },
+    "terraform": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "hashicorp/terraform-mcp-server:latest"],
+      "_category": "cloud-observability",
+      "_auth": "None for public Registry (optional TFE_TOKEN for HCP Terraform)"
+    },
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp",
+      "_category": "productivity-design",
+      "_auth": "OAuth (pairs with figma-to-code-and-motion & design-systems-and-tokens)"
+    },
+    "linear": {
+      "type": "http",
+      "url": "https://mcp.linear.app/mcp",
+      "_category": "productivity-design",
+      "_auth": "OAuth (pairs with product-strategist & product-discovery-and-prd)"
+    },
+    "stripe": {
+      "type": "http",
+      "url": "https://mcp.stripe.com",
+      "_category": "productivity-design",
+      "_auth": "OAuth or restricted Stripe API key (pairs with stripe-integrations)"
+    }
+  }
+}

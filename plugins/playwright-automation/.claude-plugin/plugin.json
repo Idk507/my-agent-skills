@@ -1,0 +1,13 @@
+{
+  "name": "playwright-automation",
+  "version": "2.0.0",
+  "description": "Production Playwright browser testing & automation plugin combining CLI snapshot efficiency, MCP exploration, planner/generator/healer agents, and hardened server lifecycle wrapper.",
+  "license": "MIT",
+  "sources": [
+    "https://github.com/microsoft/playwright-mcp",
+    "https://github.com/microsoft/playwright-cli",
+    "https://playwright.dev/docs/test-agents",
+    "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro"
+  ]
+}

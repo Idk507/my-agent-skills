@@ -1,0 +1,18 @@
+{
+  "name": "token-economizer-ops",
+  "version": "2.0.0",
+  "description": "TokenOps & runaway-call prevention plugin synthesizing Microsoft TokenEconomizer (arXiv:2610.22732), LLMLingua, RTK, Caveman, Headroom, Context Mode, Loop Breaker, and Burnstop.",
+  "license": "MIT",
+  "sources": [
+    "https://github.com/microsoft/TokenEconomizer",
+    "https://arxiv.org/abs/2610.22732",
+    "https://github.com/microsoft/llmlingua",
+    "https://github.com/rtk-ai/rtk",
+    "https://github.com/JuliusBrussee/caveman",
+    "https://github.com/headroomlabs-ai/headroom",
+    "https://github.com/mksglu/context-mode",
+    "https://github.com/sakshya73/loop-breaker",
+    "https://github.com/phuryn/burnstop",
+    "https://github.com/phuryn/claude-usage"
+  ]
+}

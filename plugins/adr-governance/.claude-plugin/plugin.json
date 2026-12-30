@@ -1,0 +1,13 @@
+{
+  "name": "adr-governance",
+  "version": "2.0.0",
+  "description": "Complete Architecture Decision Record (MADR 4.0.0) lifecycle plugin with linter, auto-indexer, pre-edit path guard hook, and compliance subagents.",
+  "license": "MIT",
+  "sources": [
+    "https://adr.github.io/madr/",
+    "https://github.com/npryce/adr-tools",
+    "https://github.com/0xDarkMatter/claude-mods/blob/main/skills/adr-ops/SKILL.md",
+    "https://github.com/skillrecordings/adr-skill",
+    "https://github.com/zircote/adr"
+  ]
+}

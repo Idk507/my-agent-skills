@@ -1,0 +1,35 @@
+{
+  "_comment": "Pinned MCP server configuration following https://github.com/shanraisshan/claude-code-best-practice, https://github.com/cloudflare/skills, https://github.com/vercel/vercel-plugin, https://github.com/openai/openai-agents-js",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "_note": "Pin exact version in production lockfile"
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "_note": "Live versioned library documentation lookup"
+    },
+    "deepwiki": {
+      "command": "npx",
+      "args": ["-y", "mcp-deepwiki@latest"],
+      "_note": "Repository architecture Q&A"
+    },
+    "claude-code-ultimate-guide": {
+      "command": "npx",
+      "args": ["-y", "claude-code-ultimate-guide-mcp@1.3.10"],
+      "_source": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide"
+    },
+    "vercel": {
+      "type": "http",
+      "url": "https://mcp.vercel.com",
+      "_source": "https://github.com/vercel/vercel-plugin"
+    },
+    "openaiDeveloperDocs": {
+      "type": "http",
+      "url": "https://developers.openai.com/mcp",
+      "_source": "https://github.com/openai/openai-agents-js"
+    }
+  }
+}

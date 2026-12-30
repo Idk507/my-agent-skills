@@ -1,0 +1,1243 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "agents-md-and-claude-md-generator",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\agents-md-and-claude-md-generator",
+      "description": "Generate concise, high-signal AGENTS.md and CLAUDE.md repository instruction files.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "api-and-interface-design",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\api-and-interface-design",
+      "description": "Design contract-first REST/GraphQL/RPC APIs applying Hyrum's Law, One-Version Rule, boundary validation, and clean error semantics. Do not use for CSS-only changes.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "backend-python-fastapi",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\backend-python-fastapi",
+      "description": "Build production Python 3.12+ and FastAPI services with Pydantic v2, async I/O, structured logging, and tests.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "better-auth-setup",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\better-auth-setup",
+      "description": "Configure Better Auth providers, email/password, organizations, 2FA, session policies, and error diagnostics. Do not use for anonymous public sites.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "cloud-architecture-design",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\cloud-architecture-design",
+      "description": "Design or review AWS, Azure or GCP architecture with Well-Architected trade-offs, capacity estimates and diagrams. Use when choosing services, designing a new system or reviewing an existing one. For container manifests use k8s-and-cloud-architecture.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "cloud-cost-optimization",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\cloud-cost-optimization",
+      "description": "Find and reduce cloud spend without breaking reliability targets. Use when a bill is high or growing, or during architecture review.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "cloudflare-workers-edge",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\cloudflare-workers-edge",
+      "description": "Build, profile, and deploy Cloudflare Workers, Durable Objects, Agents SDK, Turnstile, and Next.js on Cloudflare with wrangler/cf-cli. Do not use for AWS-only stacks.",
+      "source": "https://github.com/cloudflare/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "code-simplification",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\code-simplification",
+      "description": "Reduce code complexity safely applying Chesterton's Fence and the Rule of 500 while preserving behavior. Do not use for greenfield specs.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "codebase-onboarding-mapper",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\codebase-onboarding-mapper",
+      "description": "Map an unfamiliar repository into a concise architecture and onboarding guide.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "constraint-driven-development",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\constraint-driven-development",
+      "description": "Establish CONSTRAINTS.md floor rules, measured ratchet metrics, and time-boxed exceptions before modifying a repo. Do not use for read-only Q&A.",
+      "source": "https://github.com/addyosmani/agent-skills/blob/main/skills/constraint-driven-development/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "core-web-vitals",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\core-web-vitals",
+      "description": "Diagnose and fix Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS). Do not use for CLI/batch pipelines.",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "database-and-migrations",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\database-and-migrations",
+      "description": "Optimize SQL schemas, indexing, query plans (EXPLAIN ANALYZE), and zero-downtime database migrations.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "deprecation-and-migration",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\deprecation-and-migration",
+      "description": "Plan compulsory vs. advisory deprecations, backward-compatible DB/API migrations, and zombie-code removal. Do not use for trivial formatting.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "design-systems-and-tokens",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\design-systems-and-tokens",
+      "description": "Create or extend design tokens and component specs (primitive, semantic, component layers; light and dark themes). Use when setting up theming, fixing inconsistent UI or before building a component library.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "devops-docker-cicd",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\devops-docker-cicd",
+      "description": "Author multi-stage Dockerfiles, docker-compose stacks, GitHub Actions CI/CD, and rollback-safe deployment scripts. Do not use for prose editing.",
+      "source": "https://github.com/Samarth0211/claude-skills-free",
+      "supporting_files": []
+    },
+    {
+      "name": "frontend-design",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces avoiding generic AI defaults via intentional typography, color palettes, spacing, and motion. Do not use for backend-only APIs.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "supporting_files": []
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\frontend-ui-engineering",
+      "description": "Architect accessible, responsive component systems following WCAG 2.1 AA and WAI-ARIA APG patterns using existing project tools. Do not use for unstyled CLI scripts.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "gsap-motion-systems",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\gsap-motion-systems",
+      "description": "Build smooth, accessible GSAP animations using gsap-core, ScrollTrigger, and @gsap/react cleanup hooks. Do not use for static PDFs.",
+      "source": "https://github.com/heilcheng/awesome-agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "incremental-implementation",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\incremental-implementation",
+      "description": "Deliver features in thin, rollback-friendly vertical slices with test verification after every step. Do not use for pure architecture ideation.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "infrastructure-as-code",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\infrastructure-as-code",
+      "description": "Write and review Terraform or OpenTofu safely: modules, state, plan review and drift. Use for any infrastructure change expressed as code.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "k8s-and-cloud-architecture",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\k8s-and-cloud-architecture",
+      "description": "Generate hardened Kubernetes manifests, backend architecture patterns, and scalable microservice designs. Do not use for simple static sites.",
+      "source": "https://github.com/rmyndharis/antigravity-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "netlify-serverless",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\netlify-serverless",
+      "description": "Configure Netlify Functions, Edge Functions, Blobs, DB, Image CDN, Forms, Caching, and AI Gateway. Do not use for Kubernetes manifests.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\observability-and-instrumentation",
+      "description": "Add structured logging, RED metrics, OpenTelemetry tracing, and symptom-based alerting. Do not use for static docs.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\planning-and-task-breakdown",
+      "description": "Decompose specs into small, atomic, independently verifiable vertical slices recorded in tasks/plan.md and tasks/todo.md.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "react-best-practices",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\react-best-practices",
+      "description": "Optimize React and Next.js applications using Vercel's performance, composition, RSC, and data-fetching rules. Do not use for non-React backends.",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "react-native-and-upgrades",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\react-native-and-upgrades",
+      "description": "Apply CallStack/Vercel React Native performance best practices and step-by-step version upgrades. Do not use for desktop-only web apps.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "senior-architect",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\senior-architect",
+      "description": "Design scalable software architectures, ADRs, system boundaries, and trade-off matrices.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "shipping-and-launch",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\shipping-and-launch",
+      "description": "Execute pre-launch checklists, feature-flag staged rollouts, parallel reviewer sign-off, and rollback readiness. Do not use for early brainstorming.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "spec-driven-development",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\spec-driven-development",
+      "description": "Write SPEC.md (or delta SPEC-<change>.md) with scope, contracts, edge cases, and acceptance criteria before coding. Do not use for trivial one-line typo fixes.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "stripe-integrations",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\stripe-integrations",
+      "description": "Implement and upgrade Stripe payments, Checkout, Billing subscriptions, and idempotent webhooks safely. Do not use for non-payment CRUD APIs.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "ux-heuristic-review",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\ux-heuristic-review",
+      "description": "Review an existing interface against usability heuristics and report ranked problems with fixes. Use for design critique of a screen, mockup or running app.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "ux-research-and-flows",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\ux-research-and-flows",
+      "description": "Define users, jobs, flows and screen states before drawing UI. Use when starting a feature or product screen, or when a flow feels confusing.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "ux-writing",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\ux-writing",
+      "description": "Write interface copy: buttons, errors, empty states, confirmations and onboarding. Use when naming actions or rewriting unclear UI text.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "vercel-deploy-and-optimize",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\vercel-deploy-and-optimize",
+      "description": "Deploy, configure env vars, debug build status, and optimize Next.js/AI SDK apps on Vercel. Do not use for Cloudflare-only deploys.",
+      "source": "https://github.com/vercel/vercel-plugin",
+      "supporting_files": []
+    },
+    {
+      "name": "web-performance",
+      "domain": "01-software-engineering",
+      "path": "skills\\01-software-engineering\\web-performance",
+      "description": "Optimize loading and runtime web performance across critical rendering path, bundling, images, fonts, caching, and server response. Do not use for pure copywriting.",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "claude-api-development",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\claude-api-development",
+      "description": "Build reliable Claude API / Anthropic SDK integrations covering tool use, prompt caching, batches, files, citations, and vision. Do not use for Gemini-only code.",
+      "source": "https://github.com/anthropics/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "context-engineering",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\context-engineering",
+      "description": "Structure rules files, pack high-signal context, manage token budgets, and prevent context rot across long sessions. Do not use for binary file parsing.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "eval-hooks",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\eval-hooks",
+      "description": "Audit and validate agent hook configurations across all 34 hook events, matchers, exit-2 semantics, and 7 config scopes. Do not use for frontend CSS reviews.",
+      "source": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/examples/skills/eval-hooks/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "gemini-api-and-live-dev",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\gemini-api-and-live-dev",
+      "description": "Build applications with Gemini API, CLI, embeddings/RAG, and Live API streaming interactions. Do not use for legacy non-Gemini SDKs.",
+      "source": "https://github.com/google-gemini/gemini-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "huggingface-ml-workflows",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\huggingface-ml-workflows",
+      "description": "Use Hugging Face CLI, dataset curation, SFT LLM training, model evaluation, GGUF conversion, and paper publishing. Do not use for basic web UI styling.",
+      "source": "https://github.com/huggingface/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "llm-optimization-and-inference",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\llm-optimization-and-inference",
+      "description": "Optimize LLM serving latency/throughput with quantization (W8A8/INT4/FP8), distillation, prefix caching, and batching.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "mcp-builder",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\mcp-builder",
+      "description": "Design, implement, and evaluate Model Context Protocol (MCP) servers in Python (FastMCP) or TypeScript. Do not use for simple local CLI scripts.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "supporting_files": []
+    },
+    {
+      "name": "multi-agent-orchestration",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\multi-agent-orchestration",
+      "description": "Design cost-aware multi-agent fan-out, worktree isolation, bounded loops, and self-improving memory/skill extraction. Do not use for single-step queries.",
+      "source": "https://github.com/rmyndharis/antigravity-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "openai-agents-and-knowledge",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\openai-agents-and-knowledge",
+      "description": "Architect multi-agent handoffs, guardrails, HITL approvals, sandboxes, and verify OpenAI API specs via Docs MCP. Do not guess API flags or limits.",
+      "source": "https://github.com/openai/openai-agents-js/blob/main/.agents/skills/openai-knowledge/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "rag-and-agent-evals",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\rag-and-agent-evals",
+      "description": "Architect retrieval-augmented generation (RAG) pipelines with chunking, hybrid search, reranking, and quantitative eval harnesses. Do not use for static HTML sites.",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "skill-creator",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\skill-creator",
+      "description": "Author, scaffold, validate, and benchmark new portable Agent Skills (SKILL.md + scripts/ + references/). Do not use for editing unrelated app code.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "supporting_files": [
+        "scripts\\scaffold_skill.py"
+      ]
+    },
+    {
+      "name": "skill-eval-and-benchmarking",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\skill-eval-and-benchmarking",
+      "description": "Measure skill trigger precision, routing collisions, token budget impact, and task-completion lift. Do not use for ad-hoc prose edits.",
+      "source": "https://github.com/openai/plugins/blob/main/plugins/plugin-eval/skills/evaluate-skill/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "using-agent-skills",
+      "domain": "02-ai-engineering",
+      "path": "skills\\02-ai-engineering\\using-agent-skills",
+      "description": "Meta-router selecting the smallest matching skill, subagent, command, or hook for a task. Do not bypass domain verification gates.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "accessibility-wcag-audit",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\accessibility-wcag-audit",
+      "description": "Audit and remediate WCAG 2.1 AA accessibility across semantic structure, contrast, keyboard focus, ARIA, and forms. Do not use for backend SQL migrations.",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "code-review-and-quality",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\code-review-and-quality",
+      "description": "Conduct five-axis code review (correctness, security, performance, maintainability, tests) with severity labels and caller verification. Do not rubber-stamp diffs.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "compliance-and-risk-readiness",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\compliance-and-risk-readiness",
+      "description": "Prepare compliance checklists and risk registers for SOC 2, ISO 27001/27002, GDPR, EU AI Act, ISO 42001, and ISO 13485/14971. Do not substitute for qualified legal counsel.",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\debugging-and-error-recovery",
+      "description": "Execute five-step root-cause triage (reproduce, localize, reduce, fix, guard) with stop-the-line discipline. Do not apply blind guess-and-patch edits.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "dependency-and-supply-chain-audit",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\dependency-and-supply-chain-audit",
+      "description": "Audit package lockfiles, transitive dependencies, install scripts, and CI supply-chain exposure. Do not use for UI layout tweaks.",
+      "source": "https://github.com/trailofbits/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "doubt-driven-development",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\doubt-driven-development",
+      "description": "Run adversarial fresh-context critique against non-trivial technical decisions before committing to them. Do not use for trivial typo fixes.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "security-and-hardening",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\security-and-hardening",
+      "description": "Audit and harden applications against OWASP Top 10:2025, broken auth/authz, secrets exposure, and supply-chain risks. Do not use for unrelated prose tasks.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "semgrep-yara-static-analysis",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\semgrep-yara-static-analysis",
+      "description": "Author Semgrep rules, variant rules, CodeQL checks, and YARA malware detection signatures with true/false-positive test fixtures. Do not use for copy editing.",
+      "source": "https://github.com/trailofbits/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "sentry-error-debugging",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\sentry-error-debugging",
+      "description": "Debug production errors, performance traces, and regressions using Sentry workflows.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "test-driven-development",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\test-driven-development",
+      "description": "Apply Red-Green-Refactor, test pyramid discipline, DAMP over DRY, and the Beyonc\u00e9 Rule to new code and bug fixes. Do not skip tests to ship faster.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "threat-hunting-and-forensics",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\threat-hunting-and-forensics",
+      "description": "Hunt threats using Sigma detection rules and conduct structured digital forensics incident investigations.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "trailofbits-code-auditing",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\trailofbits-code-auditing",
+      "description": "Perform structured security research: entry-point analysis, differential review, variant analysis, CVSS scoring, and SARIF reporting. Do not use for cosmetic CSS tweaks.",
+      "source": "https://github.com/trailofbits/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "web-quality-audit",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\web-quality-audit",
+      "description": "Orchestrate full web quality audit across Core Web Vitals, accessibility, SEO, browser best practices, and agentic browsing readiness. Do not use for non-web CLIs.",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "webapp-testing",
+      "domain": "03-qa-testing-security",
+      "path": "skills\\03-qa-testing-security\\webapp-testing",
+      "description": "Test local web applications end-to-end with Playwright: server lifecycle, interactions, screenshots, console errors, and network failures. Do not use for CLI-only libraries.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "supporting_files": []
+    },
+    {
+      "name": "csv-and-data-visualization",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\csv-and-data-visualization",
+      "description": "Profile CSV datasets for anomalies/distributions and generate clear D3.js or Matplotlib/Seaborn charts. Do not fabricate missing data points.",
+      "source": "https://github.com/skillcreatorai/Awesome-Agent-Skills",
+      "supporting_files": []
+    },
+    {
+      "name": "d3-data-visualization",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\d3-data-visualization",
+      "description": "Create interactive D3.js charts and bespoke data visualizations for web apps and reports.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "data-pipeline-and-sql-tuning",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\data-pipeline-and-sql-tuning",
+      "description": "Build idempotent ETL/ELT pipelines with incremental loads, schema checks, dead-letter handling, and query optimization. Do not skip backfill safety.",
+      "source": "https://github.com/Samarth0211/claude-skills-free",
+      "supporting_files": []
+    },
+    {
+      "name": "duckdb-analytics",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\duckdb-analytics",
+      "description": "Attach databases, query Parquet/CSV/JSON files, inspect schemas, and run fast local analytics with DuckDB. Do not use for OLTP row-level web APIs.",
+      "source": "https://github.com/duckdb/duckdb-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "experimentation-and-ab-testing",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\experimentation-and-ab-testing",
+      "description": "Design A/B tests, compute sample size/power, check guardrails, and interpret experiment readouts without peeking bias. Do not declare significance from underpowered runs.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "exploratory-data-analysis",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\exploratory-data-analysis",
+      "description": "Profile data quality, missingness, distributions, outliers, leakage, and correlations with clear visuals.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "ml-modeling-and-feature-engineering",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\ml-modeling-and-feature-engineering",
+      "description": "Build leak-free ML pipelines with strong baselines, cross-validation, calibration, and SHAP interpretability.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "postgres-and-neon-optimization",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\postgres-and-neon-optimization",
+      "description": "Optimize PostgreSQL and serverless Neon schemas, indexes, EXPLAIN plans, connection pooling, and egress usage. Do not use for static Markdown docs.",
+      "source": "https://github.com/VoltAgent/claude-code-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "scientific-research-databases",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\scientific-research-databases",
+      "description": "Query biomedical, genomics, protein structure, and literature databases (PubMed, arXiv, OpenAlex, UniProt, PDB, AlphaFold, ClinVar, ChEMBL, gnomAD). Do not invent citations or IDs.",
+      "source": "https://github.com/google-deepmind/science-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "xlsx-and-spreadsheet-workflows",
+      "domain": "04-data-science-analytics",
+      "path": "skills\\04-data-science-analytics\\xlsx-and-spreadsheet-workflows",
+      "description": "Read, clean, analyze, format, and build Excel (.xlsx), CSV, and TSV workbooks with verified dynamic formulas and charts. Do not use for PDF brochures.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "supporting_files": []
+    },
+    {
+      "name": "api-and-sdk-documentation",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\api-and-sdk-documentation",
+      "description": "Author OpenAPI 3.1 specs, runnable quickstarts, SDK reference docs, and error-code guides. Do not publish unverified endpoint flags.",
+      "source": "https://github.com/rmyndharis/antigravity-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "content-research-writer",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\content-research-writer",
+      "description": "Research and write authoritative articles, blogs, and whitepapers with verified inline citations.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "doc-coauthoring",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\doc-coauthoring",
+      "description": "Co-author structured specs, proposals, and RFCs iteratively through context gathering, outlining, drafting, and reader-testing. Do not rush to final prose before aligning structure.",
+      "source": "https://github.com/anthropics/skills",
+      "supporting_files": []
+    },
+    {
+      "name": "documentation-and-adrs",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\documentation-and-adrs",
+      "description": "Write Architecture Decision Records (ADRs), detect doc-vs-code drift via git history, and maintain append-only changelogs. Do not invent undocumented behavior.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "docx-workflows",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\docx-workflows",
+      "description": "Create, edit, redline (tracked changes/comments), validate OOXML, and visually inspect Microsoft Word (.docx) documents. Do not use for plain Markdown notes.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "supporting_files": []
+    },
+    {
+      "name": "internal-comms",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\internal-comms",
+      "description": "Draft concise internal comms: 3P updates (Progress, Plans, Problems), status reports, leadership briefs, newsletters, FAQs, and incident postmortems. Do not fabricate metrics.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "supporting_files": []
+    },
+    {
+      "name": "notion-knowledge-workflows",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\notion-knowledge-workflows",
+      "description": "Capture knowledge from conversations into Notion docs, meeting prep packs, and spec-to-task boards.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "pdf-workflows",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\pdf-workflows",
+      "description": "Extract text/tables, merge/split, convert pages to images, OCR, and fill AcroForm or flat PDF forms accurately. Do not use for editable collaborative prose drafts.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "supporting_files": []
+    },
+    {
+      "name": "pptx-workflows",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\pptx-workflows",
+      "description": "Create, edit, analyze, and visually inspect PowerPoint (.pptx) decks with clean hierarchy, charts, tables, and speaker notes. Do not use for plain text outlines.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "supporting_files": []
+    },
+    {
+      "name": "writing-guidelines",
+      "domain": "05-docs-technical-writing",
+      "path": "skills\\05-docs-technical-writing\\writing-guidelines",
+      "description": "Apply clear, direct technical writing standards: active voice, scannable hierarchy, concrete specifics, and zero filler. Do not inject hype or buzzwords.",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "cfo-review",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\cfo-review",
+      "description": "Execute a 6-question executive financial review returning a GREEN / YELLOW / RED verdict with decision triggers. Do not fabricate financial inputs.",
+      "source": "https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cfo-review/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "competitive-ads-and-research",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\competitive-ads-and-research",
+      "description": "Extract and analyze competitor messaging, positioning, ads, and product differentiation.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "copywriting-and-content",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\copywriting-and-content",
+      "description": "Write high-converting landing pages, email campaigns, ad copy, and thought-leadership posts.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "figma-to-code-and-motion",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\figma-to-code-and-motion",
+      "description": "Translate Figma designs and motion specs into clean code using Figma MCP variables, design tokens, and Code Connect mappings. Do not hardcode arbitrary magic values.",
+      "source": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use/SKILL.md",
+      "supporting_files": []
+    },
+    {
+      "name": "finance-modeling-and-metrics",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\finance-modeling-and-metrics",
+      "description": "Analyze SaaS unit economics, DCF assumptions, budgeting, burn multiple, gross margin, and financial ratios transparently. Do not substitute for licensed financial advice.",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "interview-me",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\interview-me",
+      "description": "Interrogate underspecified product or engineering asks one question at a time to surface hidden requirements and constraints. Do not ask wall-of-text questionnaires.",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "lead-research-assistant",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\lead-research-assistant",
+      "description": "Identify, enrich, and qualify high-intent sales leads with tailored outreach hooks.",
+      "source": "",
+      "supporting_files": []
+    },
+    {
+      "name": "marketing-cro-and-gtm",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\marketing-cro-and-gtm",
+      "description": "Plan go-to-market launches, conversion rate optimization (CRO) experiments, positioning, and sales enablement collateral. Do not invent conversion benchmarks.",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "product-discovery-and-prd",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\product-discovery-and-prd",
+      "description": "Author crisp Product Requirements Documents (PRDs), RICE prioritization tables, UX research syntheses, and sprint health snapshots. Do not invent user survey numbers.",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "resend-email-systems",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\resend-email-systems",
+      "description": "Build reliable transactional/agent email systems with Resend API, React Email templates, batching, idempotency, webhooks, and SPF/DKIM/DMARC deliverability. Do not send unverified bulk mail.",
+      "source": "https://github.com/resend/resend-skills",
+      "supporting_files": []
+    },
+    {
+      "name": "seo-and-aeo-optimization",
+      "domain": "06-business-product-marketing",
+      "path": "skills\\06-business-product-marketing\\seo-and-aeo-optimization",
+      "description": "Audit and improve technical SEO, on-page structure, JSON-LD schema.org markup, and Answer Engine Optimization (AEO). Target Lighthouse SEO >= 95.",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "supporting_files": []
+    }
+  ],
+  "agents": [
+    {
+      "name": "ci-cd-devops-engineer",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\ci-cd-devops-engineer.md",
+      "model": "sonnet",
+      "description": "Builds minimal, pinned, secure CI/CD pipelines, containers, cloud configs, and rollback runbooks.",
+      "source": "https://github.com/Samarth0211/awesome-claude-skills-2026"
+    },
+    {
+      "name": "cloud-architect",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\cloud-architect.md",
+      "model": "inherit",
+      "description": "Reviews an architecture or IaC change against reliability, security and cost. Use for design reviews.",
+      "source": ""
+    },
+    {
+      "name": "fullstack-architect",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\fullstack-architect.md",
+      "model": "opus",
+      "description": "Designs end-to-end architecture, API contracts, data models, and rollback-safe vertical implementation plans.",
+      "source": "https://github.com/rmyndharis/antigravity-skills"
+    },
+    {
+      "name": "refactoring-specialist",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\refactoring-specialist.md",
+      "model": "sonnet",
+      "description": "Executes test-verified complexity reduction while preserving exact observable behavior.",
+      "source": "https://github.com/Samarth0211/awesome-claude-skills-2026"
+    },
+    {
+      "name": "ux-critic",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\ux-critic.md",
+      "model": "inherit",
+      "description": "Fresh-eyes usability and visual design reviewer. Use after building or changing a screen.",
+      "source": ""
+    },
+    {
+      "name": "web-performance-auditor",
+      "domain": "01-software-engineering",
+      "path": "agents\\01-software-engineering\\web-performance-auditor.md",
+      "model": "sonnet",
+      "description": "Audits Core Web Vitals (LCP, INP, CLS), bundles, and runtime traces with strict metric-honesty rules.",
+      "source": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "ai-agent-architect",
+      "domain": "02-ai-engineering",
+      "path": "agents\\02-ai-engineering\\ai-agent-architect.md",
+      "model": "opus",
+      "description": "Designs multi-agent workflows, MCP tool interfaces, RAG architectures, and bounded evaluation harnesses.",
+      "source": "https://github.com/rmyndharis/antigravity-skills"
+    },
+    {
+      "name": "cross-verifier",
+      "domain": "02-ai-engineering",
+      "path": "agents\\02-ai-engineering\\cross-verifier.md",
+      "model": "inherit",
+      "description": "Use proactively after code edits, refactors, patches, migrations, or technical claims to independently cross-verify diffs against requirements, tests, logs, and security/boundary invariants before sign-off.",
+      "source": "local-curated"
+    },
+    {
+      "name": "skill-extractor-and-memory-analyst",
+      "domain": "02-ai-engineering",
+      "path": "agents\\02-ai-engineering\\skill-extractor-and-memory-analyst.md",
+      "model": "sonnet",
+      "description": "Extracts repeatable workflows from trajectories into validated SKILL.md bundles and audits hooks/routing.",
+      "source": "https://github.com/alirezarezvani/claude-skills"
+    },
+    {
+      "name": "accessibility-auditor",
+      "domain": "03-qa-testing-security",
+      "path": "agents\\03-qa-testing-security\\accessibility-auditor.md",
+      "model": "sonnet",
+      "description": "Accessibility Engineer verifying WCAG 2.1 AA, semantic HTML, ARIA APG, keyboard focus, and contrast.",
+      "source": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "code-reviewer",
+      "domain": "03-qa-testing-security",
+      "path": "agents\\03-qa-testing-security\\code-reviewer.md",
+      "model": "opus",
+      "description": "Senior Staff Engineer performing five-axis PR review with verified caller/guard checks.",
+      "source": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "security-auditor",
+      "domain": "03-qa-testing-security",
+      "path": "agents\\03-qa-testing-security\\security-auditor.md",
+      "model": "opus",
+      "description": "Security Engineer executing OWASP Top 10:2025, threat modeling, supply-chain, and variant analysis.",
+      "source": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "test-engineer",
+      "domain": "03-qa-testing-security",
+      "path": "agents\\03-qa-testing-security\\test-engineer.md",
+      "model": "sonnet",
+      "description": "QA Specialist applying Prove-It patterns, unit/integration coverage, and Playwright E2E regression tests.",
+      "source": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "data-and-sql-analyst",
+      "domain": "04-data-science-analytics",
+      "path": "agents\\04-data-science-analytics\\data-and-sql-analyst.md",
+      "model": "sonnet",
+      "description": "Runs reproducible SQL/DuckDB/CSV analytics, validates join cardinality, and produces verified charts and spreadsheets.",
+      "source": "https://github.com/duckdb/duckdb-skills"
+    },
+    {
+      "name": "scientific-research-agent",
+      "domain": "04-data-science-analytics",
+      "path": "agents\\04-data-science-analytics\\scientific-research-agent.md",
+      "model": "opus",
+      "description": "Queries biomedical, genomics, protein, and academic literature APIs with strict provenance tracking.",
+      "source": "https://github.com/google-deepmind/science-skills"
+    },
+    {
+      "name": "document-production-specialist",
+      "domain": "05-docs-technical-writing",
+      "path": "agents\\05-docs-technical-writing\\document-production-specialist.md",
+      "model": "sonnet",
+      "description": "Produces visually verified Word (.docx), PDF, and PowerPoint (.pptx) deliverables with clean typography and pagination.",
+      "source": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "technical-writer",
+      "domain": "05-docs-technical-writing",
+      "path": "agents\\05-docs-technical-writing\\technical-writer.md",
+      "model": "sonnet",
+      "description": "Authors ADRs, OpenAPI docs, RFCs, onboarding guides, and internal comms with strict code-to-doc drift checks.",
+      "source": "https://github.com/Samarth0211/awesome-claude-skills-2026"
+    },
+    {
+      "name": "cfo-executive-advisor",
+      "domain": "06-business-product-marketing",
+      "path": "agents\\06-business-product-marketing\\cfo-executive-advisor.md",
+      "model": "opus",
+      "description": "Applies 6-question CFO review discipline across burn multiple, LTV/CAC, dilution, margins, and bear-case survival.",
+      "source": "https://github.com/alirezarezvani/claude-skills"
+    },
+    {
+      "name": "product-strategist",
+      "domain": "06-business-product-marketing",
+      "path": "agents\\06-business-product-marketing\\product-strategist.md",
+      "model": "sonnet",
+      "description": "Guides discovery interviews, PRDs, RICE prioritization, GTM positioning, and technical SEO/AEO planning.",
+      "source": "https://github.com/alirezarezvani/claude-skills"
+    }
+  ],
+  "commands": [
+    {
+      "name": "/audit-hooks",
+      "path": ".claude\\commands\\audit-hooks.md",
+      "description": "Validate hook configurations across all 34 events and 7 config scopes."
+    },
+    {
+      "name": "/build",
+      "path": ".claude\\commands\\build.md",
+      "description": "Implement the next approved slice incrementally with test-first verification."
+    },
+    {
+      "name": "/cfo-review",
+      "path": ".claude\\commands\\cfo-review.md",
+      "description": "Run 6-question executive financial review returning GREEN/YELLOW/RED verdict."
+    },
+    {
+      "name": "/code-simplify",
+      "path": ".claude\\commands\\code-simplify.md",
+      "description": "Refactor and reduce complexity while preserving exact observable behavior."
+    },
+    {
+      "name": "/orchestrate",
+      "path": ".claude\\commands\\orchestrate.md",
+      "description": "Execute Command -> Agent -> Skill workflow orchestration template."
+    },
+    {
+      "name": "/plan",
+      "path": ".claude\\commands\\plan.md",
+      "description": "Break an approved spec into thin vertical implementation slices with verification gates."
+    },
+    {
+      "name": "/review",
+      "path": ".claude\\commands\\review.md",
+      "description": "Run five-axis code review separating new defects from pre-existing base issues."
+    },
+    {
+      "name": "/ship",
+      "path": ".claude\\commands\\ship.md",
+      "description": "Parallel pre-launch review fanning out code, security, test, and web-perf auditors."
+    },
+    {
+      "name": "/spec",
+      "path": ".claude\\commands\\spec.md",
+      "description": "Create or update SPEC.md (or delta SPEC-<change>.md) before writing implementation code."
+    },
+    {
+      "name": "/test",
+      "path": ".claude\\commands\\test.md",
+      "description": "Run or write tests using Red-Green-Refactor and Playwright E2E patterns."
+    },
+    {
+      "name": "/webperf",
+      "path": ".claude\\commands\\webperf.md",
+      "description": "Run Core Web Vitals, Lighthouse, and runtime performance audit."
+    }
+  ],
+  "rules": [
+    {
+      "name": "context-budget",
+      "path": ".claude\\rules\\context-budget.md"
+    },
+    {
+      "name": "docs-and-adr",
+      "path": ".claude\\rules\\docs-and-adr.md"
+    },
+    {
+      "name": "security-baseline",
+      "path": ".claude\\rules\\security-baseline.md"
+    },
+    {
+      "name": "testing-and-verification",
+      "path": ".claude\\rules\\testing-and-verification.md"
+    }
+  ],
+  "hooks": [
+    {
+      "name": "eval_hooks_validator",
+      "path": ".claude\\hooks\\scripts\\eval_hooks_validator.py"
+    },
+    {
+      "name": "post_tool_format_verify",
+      "path": ".claude\\hooks\\scripts\\post_tool_format_verify.py"
+    },
+    {
+      "name": "pre_tool_security_guard",
+      "path": ".claude\\hooks\\scripts\\pre_tool_security_guard.py"
+    },
+    {
+      "name": "stop_verification_gate",
+      "path": ".claude\\hooks\\scripts\\stop_verification_gate.py"
+    },
+    {
+      "name": "subagent_lifecycle_logger",
+      "path": ".claude\\hooks\\scripts\\subagent_lifecycle_logger.py"
+    }
+  ],
+  "plugins": [
+    {
+      "name": "antigravity-plugin",
+      "path": ".claude\\plugins\\antigravity-plugin.json"
+    },
+    {
+      "name": "codex-plugin",
+      "path": ".claude\\plugins\\codex-plugin.json"
+    },
+    {
+      "name": "cursor-plugin",
+      "path": ".claude\\plugins\\cursor-plugin.json"
+    },
+    {
+      "name": "marketplace",
+      "path": ".claude\\plugins\\marketplace.json"
+    }
+  ],
+  "standalone_plugins": [
+    {
+      "name": "adr-governance",
+      "version": "2.0.0",
+      "path": "plugins\\adr-governance",
+      "description": "Complete Architecture Decision Record (MADR 4.0.0) lifecycle plugin with linter, auto-indexer, pre-edit path guard hook, and compliance subagents.",
+      "skills": [
+        "adr-lifecycle"
+      ],
+      "agents": [
+        "adr-author",
+        "adr-compliance"
+      ],
+      "commands": [
+        "/adr-audit",
+        "/adr-new",
+        "/adr-supersede"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "agent-testing-ladder",
+      "version": "1.0.0",
+      "path": "plugins\\agent-testing-ladder",
+      "description": "6-level testing workflow, evidence gates, anti-rationalization rebuttals, and test-immutability hooks for coding agents.",
+      "skills": [
+        "agent-testing-ladder"
+      ],
+      "agents": [],
+      "commands": [],
+      "hooks": [
+        "hooks\\guard-test-edits.sh",
+        "hooks\\hooks.json"
+      ]
+    },
+    {
+      "name": "egm-design-review",
+      "version": "2.0.0",
+      "path": "plugins\\egm-design-review",
+      "description": "Google Elephant-Goldfish Model (EGM) workflow plugin: long-horizon No-Code Elephant planning + isolated zero-context Goldfish adversarial review.",
+      "skills": [
+        "elephant-goldfish-model"
+      ],
+      "agents": [
+        "egm-antagonistic-reviewer",
+        "egm-comprehension-checker",
+        "egm-readiness-reviewer"
+      ],
+      "commands": [
+        "/egm-review"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "genius-thinking",
+      "version": "1.0.0",
+      "path": "plugins\\genius-thinking",
+      "description": "First principles, thought experiments, mental simulation, inversion and anomaly hunting.",
+      "skills": [
+        "anomaly-hunting",
+        "first-principles",
+        "inversion-and-analogy",
+        "mental-simulation",
+        "thought-experiment"
+      ],
+      "agents": [
+        "skeptic"
+      ],
+      "commands": [
+        "/genius"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "microsoft-security-and-sre",
+      "version": "2.0.0",
+      "path": "plugins\\microsoft-security-and-sre",
+      "description": "Microsoft Security/Azure/APM packaging, Probity TDD enforcement, and Google SRE FIRE incident-response plugin.",
+      "skills": [
+        "microsoft-security-and-apm",
+        "probity-tdd-enforcement",
+        "sre-incident-fire"
+      ],
+      "agents": [
+        "sre-incident-commander"
+      ],
+      "commands": [
+        "/incident-start"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "playwright-automation",
+      "version": "2.0.0",
+      "path": "plugins\\playwright-automation",
+      "description": "Production Playwright browser testing & automation plugin combining CLI snapshot efficiency, MCP exploration, planner/generator/healer agents, and hardened server lifecycle wrapper.",
+      "skills": [
+        "playwright-browser-testing"
+      ],
+      "agents": [
+        "playwright-generator",
+        "playwright-healer",
+        "playwright-planner"
+      ],
+      "commands": [
+        "/pw-fix",
+        "/pw-generate",
+        "/pw-init",
+        "/pw-review"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "project-memory",
+      "version": "1.0.0",
+      "path": "plugins\\project-memory",
+      "description": "Project memory on disk, reloaded at session start and snapshotted before compaction.",
+      "skills": [
+        "consolidate-project-memory",
+        "handoff",
+        "recall",
+        "remember"
+      ],
+      "agents": [],
+      "commands": [],
+      "hooks": [
+        "hooks\\hooks.json",
+        "hooks\\lib.js",
+        "hooks\\load-memory.js",
+        "hooks\\snapshot.js"
+      ]
+    },
+    {
+      "name": "ralph-loop",
+      "version": "2.0.0",
+      "path": "plugins\\ralph-loop",
+      "description": "Production-hardened RALPH (Ralph Wiggum Loop) plugin with fresh-context iteration loop, dual-condition exit gate, 3-state circuit breaker, and stop_hook_active safety.",
+      "skills": [
+        "ralph-autonomous-loop"
+      ],
+      "agents": [],
+      "commands": [
+        "/cancel-ralph",
+        "/ralph-loop"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "research",
+      "version": "1.0.0",
+      "path": "plugins\\research",
+      "description": "Cited deep research, literature review and source verification.",
+      "skills": [
+        "ai-research-and-experimentation",
+        "deep-research",
+        "literature-review",
+        "source-verification"
+      ],
+      "agents": [
+        "research-worker"
+      ],
+      "commands": [
+        "/research"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "swarm",
+      "version": "1.0.0",
+      "path": "plugins\\swarm",
+      "description": "Token-efficient multi-agent swarm workflow with context rules, subagent orchestration, debugging protocols, skills, and deterministic hook guardrails.",
+      "skills": [
+        "swarm"
+      ],
+      "agents": [
+        "scout",
+        "verifier"
+      ],
+      "commands": [],
+      "hooks": [
+        "hooks\\hooks.json"
+      ]
+    },
+    {
+      "name": "token-economizer-ops",
+      "version": "2.0.0",
+      "path": "plugins\\token-economizer-ops",
+      "description": "TokenOps & runaway-call prevention plugin synthesizing Microsoft TokenEconomizer (arXiv:2610.22732), LLMLingua, RTK, Caveman, Headroom, Context Mode, Loop Breaker, and Burnstop.",
+      "skills": [
+        "token-economizer"
+      ],
+      "agents": [],
+      "commands": [
+        "/budget-reset",
+        "/token-audit"
+      ],
+      "hooks": []
+    },
+    {
+      "name": "unified-security",
+      "version": "1.0.0",
+      "path": "plugins\\unified-security",
+      "description": "Unified multi-domain defensive security package combining code audit, diff review, threat modeling, cloud/IaC, edge/Zero Trust, supply-chain/AI, skill safety audits, adversarial verification, and patch suggestions.",
+      "skills": [
+        "unified-security"
+      ],
+      "agents": [
+        "cross-unit-analyst",
+        "patch-author",
+        "skill-auditor",
+        "unit-reviewer",
+        "verifier-panel"
+      ],
+      "commands": [
+        "/audit",
+        "/check-skill",
+        "/threat-model"
+      ],
+      "hooks": [
+        "hooks\\hooks.json"
+      ]
+    }
+  ]
+}

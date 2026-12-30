@@ -1,0 +1,102 @@
+{
+  "name": "ai-agent-ecosystem-pack",
+  "owner": {
+    "name": "Curated Ecosystem Pack",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  "description": "v2 curated pack featuring 6 domain bundles + 12 standalone plugin suites (Playwright, ADR, RALPH, Google EGM, Microsoft TokenEconomizer/TokenOps, Microsoft Security/SRE/Probity, Agent Testing Ladder, Swarm, Unified Security, Genius Thinking, Project Memory, Research).",
+  "version": "2.0.0",
+  "license": "MIT / Apache-2.0 / CC-BY-4.0 (see CITATIONS.md per component)",
+  "plugins": [
+    {
+      "name": "software-engineering-pack",
+      "source": "./skills/01-software-engineering",
+      "description": "SDLC, architecture, React/Next.js, Vercel, Cloudflare, Netlify, Neon, Stripe, Better Auth, Web Quality."
+    },
+    {
+      "name": "ai-engineering-pack",
+      "source": "./skills/02-ai-engineering",
+      "description": "MCP builder, RAG, agent orchestration, Gemini API/Live, OpenAI Agents, Hugging Face, skill authoring & evals."
+    },
+    {
+      "name": "qa-testing-security-pack",
+      "source": "./skills/03-qa-testing-security",
+      "description": "TDD, Playwright E2E, Trail of Bits security auditing, OWASP, Semgrep/YARA, compliance."
+    },
+    {
+      "name": "data-science-analytics-pack",
+      "source": "./skills/04-data-science-analytics",
+      "description": "DuckDB, Postgres optimization, spreadsheets, CSV analytics, DeepMind scientific databases."
+    },
+    {
+      "name": "docs-technical-writing-pack",
+      "source": "./skills/05-docs-technical-writing",
+      "description": "DOCX/PDF/PPTX workflows, ADRs, OpenAPI docs, writing guidelines, internal comms."
+    },
+    {
+      "name": "business-product-marketing-pack",
+      "source": "./skills/06-business-product-marketing",
+      "description": "Product discovery, PRDs, SEO/AEO, CRO, finance/DCF, CFO/C-level review, Figma, Resend."
+    },
+    {
+      "name": "playwright-automation",
+      "source": "./plugins/playwright-automation",
+      "description": "Playwright CLI/MCP testing, planner/generator/healer agents, 20-item rubric, hardened with_server_safe.py."
+    },
+    {
+      "name": "adr-governance",
+      "source": "./plugins/adr-governance",
+      "description": "MADR 4.0.0 ADR lifecycle, adr_lint.py --strict, adr_index.py, adr_touching.py exit-10 pre-edit guard."
+    },
+    {
+      "name": "ralph-loop",
+      "source": "./plugins/ralph-loop",
+      "description": "Hardened RALPH loop with dual-condition exit, 3-state circuit breaker, stop_hook_active & session_id isolation."
+    },
+    {
+      "name": "egm-design-review",
+      "source": "./plugins/egm-design-review",
+      "description": "Google Elephant-Goldfish Model (EGM): No-Code Elephant planning + isolated zero-context Goldfish adversarial review."
+    },
+    {
+      "name": "token-economizer-ops",
+      "source": "./plugins/token-economizer-ops",
+      "description": "Microsoft TokenEconomizer + TokenOps: micro-skills, tool pruning, Loop Breaker, Burnstop, RTK/Headroom/Context-Mode guide."
+    },
+    {
+      "name": "microsoft-security-and-sre",
+      "source": "./plugins/microsoft-security-and-sre",
+      "description": "Microsoft Security/Azure/APM packaging, Probity TDD enforcement, and Google SRE FIRE incident-response suite."
+    },
+    {
+      "name": "agent-testing-ladder",
+      "source": "./plugins/agent-testing-ladder",
+      "description": "4-layer agent verification ladder with anti-rationalization discipline and PreToolUse test-edit guard hook."
+    },
+    {
+      "name": "swarm",
+      "source": "./plugins/swarm",
+      "description": "Token-efficient /swarm workflow with read-only scout and verifier subagents plus .env/secrets PreToolUse guard."
+    },
+    {
+      "name": "unified-security",
+      "source": "./plugins/unified-security",
+      "description": "Multi-agent security audit, threat modeling, patch authoring, and skill safety verification suite."
+    },
+    {
+      "name": "genius-thinking",
+      "source": "./plugins/genius-thinking",
+      "description": "Structured reasoning toolkit: first-principles, thought experiments, mental simulation, inversion/analogy, anomaly hunting, skeptic agent, /genius."
+    },
+    {
+      "name": "project-memory",
+      "source": "./plugins/project-memory",
+      "description": "Persistent cross-session project memory with remember, recall, handoff, consolidation, and SessionStart/PreCompact hooks."
+    },
+    {
+      "name": "research",
+      "source": "./plugins/research",
+      "description": "Cited deep research, literature review, source verification, AI experimentation, research-worker agent, and /research command."
+    }
+  ]
+}
